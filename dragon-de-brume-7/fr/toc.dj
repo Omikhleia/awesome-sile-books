@@ -28,7 +28,7 @@ SILE.call("vfill")
 
 {custom-style="OtherBooks"}
 Illustration recto:
-H.\ J. Ford{.smallcaps}, "Queen Waltheow and Beowulf" in Andrew Lang{.smallcaps}, _The Red book of animal stories,_ 1899 (détail).
+H.\ J. Ford{.smallcaps}, "Queen Waltheow and Beowulf" in Andrew Lang{.smallcaps}, _The Red Book of Animal Stories,_ 1899 (détail).
 
 ```=sile-lua
 SILE.call("framebreak")
