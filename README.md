@@ -15,6 +15,7 @@ I also use these works to check that _re·sil·ient_ is working as expected; and
 | ---- | ----------- |
 | **dragon-de-brume-5/dragon-de-brume-5.silm** | _On some stars, flowers & places in Middle-earth,_ published volume. [README](dragon-de-brume-5/README.md). |
 | **dragon-de-brume-6/dragon-de-brume-6.silm** | _On cartography, maps & locations in Middle-earth,_ published volume. [README](dragon-de-brume-6/README.md). |
+| **dragon-de-brume-7/dragon-de-brume-7.silm** | _La mythologie anglaise perdue de J. R. R. Tolkien,_ published volume. [README](dragon-de-brume-7/README.md). |
 | **dragon-de-brume-hs/dragon-de-brume-hs.silm** | _A bibliography of Tolkien studies in French & English,_ published volume. [README](dragon-de-brume-hs/README.md). |
 
 ### Showcase booklets
