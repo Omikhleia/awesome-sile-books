@@ -11,15 +11,6 @@ SILE.call("noheaders")
 
 
 ```=sile-lua
--- Small dirty hack to override the chapter command with a fancy background
-local c = SILE.Commands["chapter"]
-SILE.Commands["chapter"] = function (options, content)
-  c(options, content)
-  SILE.call("background", { allpages=false, src="images/motif-chapter.jpg" })
-end
-```
-
-```=sile-lua
 -- Still a bit tricky to play with vertical alignments, heh.
 SILE.call("supereject")
 SILE.call("hbox")

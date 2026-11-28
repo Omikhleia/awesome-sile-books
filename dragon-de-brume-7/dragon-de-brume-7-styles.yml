@@ -968,6 +968,8 @@ sectioning-chapter:
         reference: "sectioning-chapter-ref-number"
       pagestyle:
         open: "odd"
+        background:
+          image: "images/motif-chapter.jpg"
       settings:
         toclevel: 1
 
